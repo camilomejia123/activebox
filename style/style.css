@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Noto Sans', sans-serif;
+}
+
+/* CONTENEDOR */
+.contenedor-general {
+    display: grid;
+    grid-template-areas:
+        "inicio"
+        "caracteristicas"
+        "galeria"
+        "equipo"
+        "opiniones"
+        "descarga"
+        "info"
+        "footer";
+}
+
+/* INICIO */
+.seccion-inicio {
+    grid-area: inicio;
+    background-image: linear-gradient(to top right, #303354e7), url(../assets/images/Layer\ 34.png);
+    background-size: cover;
+    background-position: center;
+}
+
+.menu-arriba {
+    display: flex;
+    padding: 30px;
+    justify-content: space-around;
+    border-bottom: 1px solid gray;
+    width: 60%;
+    margin: 0 auto;
+}
+
+.links-menu {
+    display: flex;
+    gap: 40px;
+}
+
+.links-menu a {
+    text-decoration: none;
+    color: gray;
+}
+
+/* TEXTO PRINCIPAL */
+.texto-principal {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 110px 250px;
+    color: white;
+    text-align: center;
+}
+
+.texto-principal h1 {
+    font-size: 80px;
+    padding-bottom: 20px;
+    padding-inline: 100px;
+}
+
+.texto-principal button {
+    padding: 8px 20px;
+    margin-top: 70px;
+    color: white;
+    background-color: #E84546;
+    border: none;
+}
+
+/* CARACTERÍSTICAS */
+.seccion-caracteristicas {
+    grid-area: caracteristicas;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
+
+.contenedor-caracteristicas {
+    display: grid;
+    grid-template-columns: 300px 300px 300px;
+    gap: 20px;
+}
+
+.contenedor-caracteristicas p {
+    color: gray;
+    font-size: 10px;
+    padding-top: 20px;
+}
+
+.contenedor-caracteristicas span {
+    color: black;
+    font-weight: bold;
+}
+
+.caja-caracteristica {
+    text-align: center;
+}
+
+/* GALERÍA */
+.seccion-imagenes {
+    grid-area: galeria;
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+}
+
+.seccion-imagenes img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* EQUIPO */
+.seccion-equipo {
+    grid-area: equipo;
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+
+.contenedor-equipo {
+    display: grid;
+    grid-template-columns: repeat(4, 280px);
+    gap: 40px;
+}
+
+.persona img {
+    width: 280px;
+}
+
+.persona h3 {
+    font-weight: lighter;
+    font-size: 22px;
+    margin-top: 20px;
+}
+
+.cargo {
+    font-size: 12px;
+    color: red;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.descripcion {
+    font-size: 13px;
+    color: gray;
+    line-height: 20px;
+    width: 280px;
+}
+
+.redes {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.redes img {
+    width: 18px;
+    height: 18px;
+    padding: 8px;
+    border: 1px solid #f2f2f2;
+    border-radius: 4px;
+}
+
+/* OPINIONES */
+.seccion-opiniones {
+    grid-area: opiniones;
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+
+.imagen-opinion {
+    background-image: url("../assets/images/Layer\ 19.png");
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+}
+
+.texto-opinion {
+    background-color: #5a3c4d;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: white;
+    padding: 60px 80px;
+}
+
+.frase {
+    font-size: 30px;
+    line-height: 1.4;
+    font-style: italic;
+    max-width: 550px;
+}
+
+.autor {
+    margin-top: 15px;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.puntos {
+    margin-top: 20px;
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    width: 100%;
+}
+
+.puntos span {
+    width: 10px;
+    height: 10px;
+    background: rgba(255,255,255,0.3);
+    border-radius: 50%;
+}
+
+.puntos .activo {
+    background: white;
+}
+
+/* DESCARGA */
+.seccion-descarga {
+    grid-area: descarga;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 90px 0;
+    background-color: #f8f8f8;
+}
+
+.seccion-descarga h1 {
+    font-weight: lighter;
+}
+
+.seccion-descarga button {
+    background-color: #E84546;
+    color: white;
+    border: none;
+    padding: 14px 40px;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    cursor: pointer;
+}
+
+/* INFO */
+.info-final {
+    grid-area: info;
+    background-color: #3A3E63;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 70px 250px;
+    text-align: center;
+}
+
+.info-final h4 {
+    color: white;
+    padding-bottom: 10px;
+}
+
+.info-final p {
+    color: gray;
+}
+
+.iconos-footer img {
+    width: 20px;
+    height: 20px;
+    padding: 8px;
+    border: 1px solid #f2f2f2;
+    border-radius: 4px;
+}
+
+/* FOOTER */
+.pie-pagina {
+    grid-area: footer;
+    background-color: #282b47;
+    padding: 30px;
+    text-align: center;
+}
+
+.pie-pagina p {
+    color: gray;
+}
+
+.pie-pagina span {
+    color: white;
+}
+
+/* ================= MEDIA QUERIES (COMPLETAS) ================= */
+
+@media(max-width:1279px) {
+    .menu-arriba { width: 80%; }
+    .texto-principal { padding: 100px 10px; }
+    .seccion-imagenes { grid-template-columns: repeat(2, auto); }
+    .contenedor-equipo { grid-template-columns: repeat(2, 280px); }
+    .contenedor-caracteristicas { grid-template-columns: 300px 300px; }
+    .info-final { padding: 70px 100px; }
+}
+
+@media(max-width:920px) {
+    .menu-arriba {
+        flex-direction: column;
+        align-items: center;
+    }
+    .texto-principal h1 { font-size: 50px; }
+    .menu-arriba img { width: 300px; }
+    .seccion-caracteristicas { padding: 70px; }
+}
+
+@media(max-width:768px) {
+    .texto-principal p { padding-inline: 20px; }
+    .contenedor-caracteristicas { grid-template-columns: 300px; }
+    .seccion-imagenes { grid-template-columns: auto; }
+    .contenedor-equipo { grid-template-columns: 280px; }
+    .links-menu { flex-wrap: wrap; padding-inline-start: 50px; }
+    .seccion-opiniones { grid-template-columns: auto; }
+    .imagen-opinion { display: none; }
+    .info-final { grid-template-columns: 1fr; gap: 34px; }
+    .persona { text-align: center; }
+    .redes { justify-content: center; }
+}
+
+@media(max-width:480px) {
+    .menu-arriba {
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .menu-arriba img { width: 200px; }
+    .links-menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        padding: 0;
+    }
+    .texto-principal { padding: 80px 20px; }
+    .texto-principal h1 {
+        font-size: 36px;
+        padding-inline: 0;
+    }
+    .seccion-caracteristicas { padding: 50px 20px; }
+    .contenedor-caracteristicas,
+    .seccion-imagenes,
+    .contenedor-equipo {
+        grid-template-columns: 1fr;
+    }
+    .descripcion {
+        width: 100%;
+        max-width: 260px;
+        margin: 0 auto;
+    }
+    .info-final {
+        padding: 50px 20px;
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
